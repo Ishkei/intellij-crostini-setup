@@ -209,6 +209,20 @@ rm ~/.local/share/applications/jetbrains-idea-ultimate.desktop
 update-desktop-database ~/.local/share/applications
 ```
 
+## Pushing to GitHub
+
+To share your setup with others or back it up on GitHub, you can use the included setup script:
+
+```bash
+# Make the script executable
+chmod +x setup-github.sh
+
+# Run the script
+./setup-github.sh
+```
+
+The script will guide you through the process of creating a new GitHub repository and pushing your code.
+
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
@@ -218,3 +232,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - JetBrains for creating IntelliJ IDEA
 - Google for ChromeOS and Crostini
 - The open-source community for various solutions and workarounds
+
+## Contributing
+
+Contributions are welcome! Please read our [Contributing Guidelines](CONTRIBUTING.md) for details on how to contribute to this project.
+
+## Code of Conduct
+
+This project adheres to the Contributor Covenant [Code of Conduct](CODE_OF_CONDUCT.md). By participating, you are expected to uphold this code.
